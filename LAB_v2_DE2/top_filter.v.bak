@@ -1,0 +1,14 @@
+module top_filter(
+input clk,
+input rst_n,
+input [23:0] data_in,
+output [23:0] data_out
+);
+
+FIR_pipe_filter FIR_block(
+.clk(clk),
+.rst_n(rst_n),
+.line_in(data_in),
+.line_out(data_out)
+);
+endmodule

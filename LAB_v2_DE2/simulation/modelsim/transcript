@@ -1,0 +1,5 @@
+# Compile of FIR_pipe_filter.v was successful.
+# Compile of tb_top_filter.v was successful.
+# Compile of top_filter.v was successful.
+# 3 compiles, 0 failed with no errors. 
+vsim +altera -do top_filter_run_msim_rtl_verilog.do -l msim_transcript -gui work.tb_top_filter

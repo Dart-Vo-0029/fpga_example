@@ -1,0 +1,3 @@
+Warning (10268): Verilog HDL information at mulin_oneout.v(38): always construct contains both blocking and non-blocking assignments
+Warning (10268): Verilog HDL information at i2c_master.v(36): always construct contains both blocking and non-blocking assignments
+Info (10281): Verilog HDL Declaration information at FIR_pipe_filter.v(16): object "COEFFS" differs only in case from object "coeffs" in the same scope

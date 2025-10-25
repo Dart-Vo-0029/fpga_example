@@ -1,0 +1,22 @@
+E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/FIR_pipe_filter.v {1 {vlog -work work E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/FIR_pipe_filter.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module FIR_pipe_filter
+
+Top level modules:
+	FIR_pipe_filter
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/top_filter.v {1 {vlog -work work E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/top_filter.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module top_filter
+
+Top level modules:
+	top_filter
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/tb_top_filter.v {1 {vlog -work work E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/tb_top_filter.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module tb_top_filter
+
+Top level modules:
+	tb_top_filter
+
+} {} {}}

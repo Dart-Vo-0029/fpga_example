@@ -1,0 +1,39 @@
+# vsim +altera -do top_filter_run_msim_rtl_verilog.do -l msim_transcript -gui work.tb_top_filter 
+# Loading work.tb_top_filter
+# Loading work.top_filter
+# Loading work.FIR_pipe_filter
+# do top_filter_run_msim_rtl_verilog.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Modifying E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/simulation/modelsim/fir_filter.mpf
+# 
+# vlog -vlog01compat -work work +incdir+E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2 {E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/top_filter.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module top_filter
+# 
+# Top level modules:
+# 	top_filter
+# vlog -vlog01compat -work work +incdir+E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2 {E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/FIR_pipe_filter.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module FIR_pipe_filter
+# 
+# Top level modules:
+# 	FIR_pipe_filter
+# 
+add wave -position end  sim:/tb_top_filter/clk
+add wave -position end  sim:/tb_top_filter/rst_n
+add wave -position end  sim:/tb_top_filter/data_in
+add wave -position end  sim:/tb_top_filter/data_out
+add wave -position end  sim:/tb_top_filter/n
+add wave -position end  sim:/tb_top_filter/t
+add wave -position end  sim:/tb_top_filter/sine_signal
+add wave -position end  sim:/tb_top_filter/noise_signal
+add wave -position end  sim:/tb_top_filter/mixed_signal
+run -all
+# ** Note: $finish    : E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/tb_top_filter.v(65)
+#    Time: 12090 us  Iteration: 1  Instance: /tb_top_filter
+# 1
+# Break in Module tb_top_filter at E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/tb_top_filter.v line 65

@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="top_filter">
+		<CBX_INST_ENTRY INSTANCE_NAME="|top_filter|clk_div:clk_conf|lpm_divide:Mod0" CBX_FILE_NAME="lpm_divide_k6m.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top_filter|triangle_wave:triangle_blk|altsyncram:romdata_rtl_0" CBX_FILE_NAME="altsyncram_7k81.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top_filter|clk_div:clk_conf|lpm_divide:Div0" CBX_FILE_NAME="lpm_divide_6gm.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top_filter|clk_div:clk_conf|lpm_divide:Div2" CBX_FILE_NAME="lpm_divide_5gm.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top_filter|clk_div:clk_conf|lpm_divide:Mod1" CBX_FILE_NAME="lpm_divide_k6m.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top_filter|noise_wave:noi_blk|altsyncram:data_rom_rtl_0" CBX_FILE_NAME="altsyncram_o781.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top_filter|clk_div:clk_conf|lpm_divide:Div3" CBX_FILE_NAME="lpm_divide_2gm.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top_filter|ecg_wave:ecg_blk|altsyncram:romdata_rtl_0" CBX_FILE_NAME="altsyncram_v281.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top_filter|sawtooth_wave:sawtooth_blk|altsyncram:romdata_rtl_0" CBX_FILE_NAME="altsyncram_6i81.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top_filter|sine_wave:sine_blk|altsyncram:romdata_rtl_0" CBX_FILE_NAME="altsyncram_8881.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|top_filter|square_wave:square_blk|altsyncram:romdata_rtl_0" CBX_FILE_NAME="altsyncram_af81.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

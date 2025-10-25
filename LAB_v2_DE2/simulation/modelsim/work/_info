@@ -1,0 +1,63 @@
+m255
+K3
+13
+cModel Technology
+Z0 dE:\Hais_files\hk_251\DSP_FPGA\Lab_content\btl_2\LAB_v2_DE2\simulation\modelsim
+vFIR_pipe_filter
+Z1 I7aC>N?PjXoCd;_XnC=HzJ3
+Z2 Vklh=5SE4^Aj4BQ=KIm@?20
+Z3 dE:\Hais_files\hk_251\DSP_FPGA\Lab_content\btl_2\LAB_v2_DE2\simulation\modelsim
+Z4 w1761280605
+Z5 8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/FIR_pipe_filter.v
+Z6 FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/FIR_pipe_filter.v
+L0 1
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+Z9 n@f@i@r_pipe_filter
+Z10 !s100 TY[zh<OaekY6gkX=j3[4[3
+Z11 !s108 1761281256.860000
+Z12 !s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/FIR_pipe_filter.v|
+Z13 !s90 -reportprogress|300|-work|work|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/FIR_pipe_filter.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vtb_top_filter
+Z14 IzU[TbkKYcGLzk1mHWk^m81
+Z15 VOVeHTk@F6ZdNHUeoI0Hl:1
+R3
+Z16 w1761279441
+Z17 8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/tb_top_filter.v
+Z18 FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/tb_top_filter.v
+L0 3
+R7
+r1
+31
+R8
+!i10b 1
+Z19 !s100 eeFhFV=SD1jT1>kXiScoI2
+!s85 0
+Z20 !s108 1761281256.894000
+Z21 !s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/tb_top_filter.v|
+Z22 !s90 -reportprogress|300|-work|work|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/tb_top_filter.v|
+!s101 -O0
+vtop_filter
+!i10b 1
+!s100 f[=I8[z>mVdl<63J4d]FQ0
+IhakDAMd5576bC`C6CSD<D1
+VIYcnbNR=aWjk<_0bIc`Gg1
+R3
+w1761280045
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/top_filter.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/top_filter.v
+L0 1
+R7
+r1
+!s85 0
+31
+!s108 1761281256.939000
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/top_filter.v|
+!s90 -reportprogress|300|-work|work|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/btl_2/LAB_v2_DE2/top_filter.v|
+!s101 -O0
+R8
